@@ -1,0 +1,87 @@
+*{
+  margin: 0;
+  text-decoration: none;
+  padding: 0;
+  color: white;
+  border: none;
+}
+
+body{
+  background-image: url("ChatGPT\ Image\ Aug\ 5\,\ 2025\,\ 02_57_41\ PM.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container{
+  background: transparent;
+  height: 500px;
+  width: 400px;
+  border: black 2px solid;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  backdrop-filter: blur(25px);
+  gap: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.search-container{
+  width: 100%;
+  overflow: hidden;
+}
+
+.container input{
+  position: relative;
+  padding-left: 10px;
+  color: #CBCBD4;
+  font-family: "VT323", monospace;
+  font-size: 1.6rem;
+  width: 100%;
+  height: 65px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom: 3px solid black;
+  background: transparent;
+  overflow: hidden;
+  box-shadow: inset 0 0 5px rgba(255, 255, 255, 0.2);
+}
+
+.container input::placeholder{
+  font-size: 1.6rem;
+  color: #CBCBD4;
+}
+
+.search-container button{
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 65px;
+  border-top-right-radius: 20px;
+  width: 50px;
+  background: transparent;
+}
+
+.search-container i{
+  color: #CBCBD4;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.type{
+  font-family: "VT323", monospace;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.pokemon-img{
+  height: 300px;
+}
